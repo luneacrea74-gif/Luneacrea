@@ -1,6 +1,33 @@
-# React + TypeScript + Vite
+# Lunea Créa - Boutique de Pampilles
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Boutique en ligne spécialisée dans les pampilles artisanales et bijoux.
+
+![Logo Lunea Créa](./public/logo.svg)
+
+## Structure du projet
+
+```
+src/
+├── components/
+│   ├── layout/         # Layouts (Header, Footer, Navigation)
+│   └── ui/             # Composants UI réutilisables (Button, Card, etc.)
+├── pages/              # Pages de l'application
+├── hooks/              # Custom React hooks
+├── utils/              # Fonctions utilitaires
+├── types/              # Types TypeScript
+├── context/            # Contexts React (Auth, Cart, etc.)
+├── data/               # Données statiques (produits, catégories)
+├── services/           # Appels API et services externes
+└── styles/             # Styles globaux et variables
+
+public/
+├── logo.svg            # Logo de la boutique
+└── images/             # Images des produits
+```
+
+## Technologies
+
+- React + TypeScript + Vite
 
 Currently, two official plugins are available:
 
